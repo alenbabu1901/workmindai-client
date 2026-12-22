@@ -1,0 +1,1 @@
+{"root":["./src/main.tsx","./src/vite-env.d.ts","./src/app/App.tsx","./src/lib/api/client.ts","./src/lib/api/endpoints.ts","./src/lib/utils/filterPlaces.ts"],"errors":true,"version":"5.8.3"}
